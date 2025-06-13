@@ -1,0 +1,8 @@
+time_resolution: 0.1
+use_failures_in_dcopf: True
+objective_function: e_avg
+time_steps:
+  grid: 0.1
+  afrr: 4
+  failure: 0.1
+  central_controller: 0.1

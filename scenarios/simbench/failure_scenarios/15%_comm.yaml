@@ -1,0 +1,121 @@
+
+
+failures:
+  StaticGen-121:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-109:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-108:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-110:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-54:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-65:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-69:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-76:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-82:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-97:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-79:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-5:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-13:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-12:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-68:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-67:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-27:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-17:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-9:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-20:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-15:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-35:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-27:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-40:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-10:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-48:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-2:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-124:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-52:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-71:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-75:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-81:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-92:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-100:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-77:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-95:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-79:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  Storage-99:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+
+
+
+

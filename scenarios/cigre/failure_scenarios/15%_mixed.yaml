@@ -1,0 +1,17 @@
+
+
+failures:
+  StaticGen-3:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-10:
+    - !tuple [ 6.0, !DERState DEVICE_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-1:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+  StaticGen-6:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]
+
+

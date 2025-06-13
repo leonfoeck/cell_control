@@ -1,0 +1,6 @@
+
+
+failures:
+  StaticGen-8:
+    - !tuple [ 6.0, !DERState COMMUNICATION_FAILURE ]
+    - !tuple [ 150.0, !DERState FULLY_FUNCTIONAL ]

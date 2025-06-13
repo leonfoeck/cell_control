@@ -1,0 +1,42 @@
+# ─── VCS ────────────────────────────────────────────────────────
+.git
+
+# ─── Python caches ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+
+# ─── Virtual environments ───────────────────────────────────────
+venv*/
+env*/
+.venv/
+
+# ─── Editor / OS junk ───────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# ─── Build artefacts ────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+
+# ─── Simulation outputs & big data ──────────────────────────────
+data/results/summarized_data
+data/results/result_analysis
+data/results/pid_tuning_results
+data/results/simulation_results
+data/results/controller_testing_Ziegler_Nichols_results
+data/graphs/
+data/summarized_data/
+*.parquet
+*.csv
+*.png
+*.svg
+*.log
+temp/
+
+# ─── Secrets (keep out of the image) ────────────────────────────
+.env
+*.key
+*.pem

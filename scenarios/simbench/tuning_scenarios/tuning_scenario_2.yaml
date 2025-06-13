@@ -1,0 +1,19 @@
+# src/scenarios/decentralized/simbench/tuning_scenario_1.yaml
+
+efficient: True
+start_time_of_profiles: 2016-01-01 00:00:00
+start_time: 2016-06-10 12:00:00
+end_time: 2016-06-10 12:00:04
+epoch: 200
+pop_size: 80
+save_population: false
+tuning_algorithm: 'ACGWO'
+base_values_grid:
+  - 6.374705572599488
+afrr_setpoints:
+  - 6.25
+power_change_control: False
+ub :
+  - 60
+  - 80
+  - 1

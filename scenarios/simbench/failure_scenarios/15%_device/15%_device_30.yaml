@@ -1,0 +1,79 @@
+failures:
+  Storage-14:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-15:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-108:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-133:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-25:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-74:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-63:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-70:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-43:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-111:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-3:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-130:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-7:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-21:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-46:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-113:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-95:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-88:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-31:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-12:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-120:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-111:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-97:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-48:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  StaticGen-97:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]
+  Storage-18:
+  - !tuple [8.1, !DERState DEVICE_FAILURE]
+  - !tuple [80, !DERState FULLY_FUNCTIONAL]

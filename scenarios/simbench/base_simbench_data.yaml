@@ -1,0 +1,6 @@
+net_file: "data/benchmark_grids/1-MV-urban--2-no_sw"
+efficient: False
+start_time_of_profiles: 2016-01-01 00:00:00
+s_nom: 25 # round(24.51719961788167) MVA for Simbench Value of Ext_Grid when sgen is 0 storage is 0 and load is max
+pid_gains: [45.36205197337432, 61.893481976641006, 0.056869028623199334]
+gamma: 0.10817 # tuning factor for the loss_factor in the central

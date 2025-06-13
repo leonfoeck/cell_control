@@ -1,0 +1,18 @@
+# src/scenarios/decentralized/cigre/tuning_scenario_1.yaml
+
+efficient: true
+duration: 4
+epoch: 200
+pop_size: 80
+save_population: false
+tuning_algorithm: 'ACGWO'
+keep_afrr_signal_steady: True
+base_values_grid:
+  - 43.801463453133536
+afrr_setpoints:
+  - 1.0
+power_change_control: True
+ub :
+  - 20
+  - 0
+  - 20

@@ -1,0 +1,10 @@
+time_resolution: 0.1
+use_ramp_rate: False
+power_change_control: False
+time_steps:
+  grid: 0.1
+  afrr: 4
+  failure: 0.1
+  pid: 0.1
+  limit_sign_switcher: 0.1
+  power_change_sign_switcher: 0.1
